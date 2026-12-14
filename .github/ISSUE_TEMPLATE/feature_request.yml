@@ -1,0 +1,22 @@
+name: Feature request
+description: Suggest a learning or usability improvement.
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Learning or usability problem
+      description: Describe the audience, scenario, and problem you want to solve.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Desired outcome
+      description: Explain what a learner should be able to do and how the improvement could be evaluated.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Share relevant references, examples, or alternatives using synthetic data.

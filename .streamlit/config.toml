@@ -1,0 +1,16 @@
+[theme]
+primaryColor = "#087F8C"
+font = "sans serif"
+headingFont = "sans serif"
+baseRadius = "medium"
+
+[theme.light]
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F0F5F7"
+textColor = "#172B3A"
+
+[theme.dark]
+primaryColor = "#65D5DB"
+backgroundColor = "#101C26"
+secondaryBackgroundColor = "#192C39"
+textColor = "#EDF6FA"

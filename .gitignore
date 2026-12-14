@@ -1,0 +1,21 @@
+.venv/
+.uv-cache/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.env
+.streamlit/secrets.toml
+
+# Local tooling artifacts and credentials
+.env.*
+!.env.example
+.streamlit/secrets.*.toml
+*.log
+.coverage
+/test-results/
+/playwright-report/
+/.browser-profile/
+
+# Retain development comparisons locally
+/docs/screenshots/m6b2/
