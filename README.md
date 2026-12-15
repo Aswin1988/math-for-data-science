@@ -1,5 +1,9 @@
 # Data Science Mathematics Lab
 
+**[Launch Live Demo](https://math-for-data-science.streamlit.app/)**
+
+[![Open the app on Streamlit Community Cloud](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://math-for-data-science.streamlit.app/)
+
 **Learn mathematics for data science by changing inputs and seeing how the results move.** Data Science Mathematics Lab is an interactive Python and Streamlit application with visual experiments in statistics, linear algebra, probability, calculus, optimization, and machine learning mathematics. Its Business Lab connects those ideas to synthetic cases in business analytics.
 
 ![Data Science Mathematics Lab homepage with shortcuts to Mathematics Lab, Business Lab, and Learning Paths](docs/images/01-home.png)
